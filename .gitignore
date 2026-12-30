@@ -1,0 +1,38 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+local.properties
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/shelf/
+.DS_Store
+Thumbs.db
+/build/
+build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Local Android Emulator / AVD (never commit)
+/avd/
+avd/
+
+# Build artifacts & signing keys
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+*.jks
+*.keystore
+
+# Local tool index state
+.gortex/
